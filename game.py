@@ -17,6 +17,7 @@ trivia = [
 def ask_q(question, answer, options):
     is_correct = False;
     # Display the question & options
+    print(question)
     # Take user input
     # Check if user input matches correct answer
     return is_correct
@@ -27,5 +28,10 @@ def main():
     user_name = input("Enter your name: ")
     print(f"Welcome, {user_name}!")
     # Test out your ask_q function
+    for q in trivia:
+        question = q['question']
+        answer = q['answer']
+        options = q['options']
+        ask_q(question, answer, options)
 
 main()
