@@ -1,5 +1,5 @@
 # LIST of all trivia questions 
-# Each question is a DICTIONARY
+# Each individual question is a DICTIONARY
 trivia = [
             {
                 'question': 'Which type is super effective on ⚡️ ELECTRIC?',
